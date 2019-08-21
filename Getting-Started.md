@@ -11,6 +11,7 @@ Paste the link https://github.com/MerlinDS/UIDataBind.git and click Add button.
 Import examples for features overview Window -> UIDataBind -> Import UIDataBind Examples.
 Then open *Assets/UIDataBind/Examples/SampleScene
 
+## <a name="#troubleshooting">
 ### Troubleshooting
 
 * If Package Manager has not "Add package from git URL" option make sure you have Unity 2019.3 installed.
