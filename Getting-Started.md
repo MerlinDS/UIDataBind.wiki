@@ -14,7 +14,7 @@ Then open *Assets/UIDataBind/Examples/SampleScene
 ### Troubleshooting
 
 * If Package Manager has not "Add package from git URL" option make sure you have Unity 2019.3 installed.
-* If all fonts is invisible in the SampleScene import TMP Essentials to a project. (Window -> TextMeshPro -> Import TMP Essentials Resources)
+* If all fonts are invisible in the SampleScene import TMP Essentials to a project. (Window -> TextMeshPro -> Import TMP Essentials Resources)
 
 ## Prerequisites
 ### Unity 2019.3
